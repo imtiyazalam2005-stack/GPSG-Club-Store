@@ -13,6 +13,8 @@ export default function App(){
  const [loading,setLoading]=useState(false),[notice,setNotice]=useState(''),[email,setEmail]=useState(''),[password,setPassword]=useState('');
  const [search,setSearch]=useState(''),[cart,setCart]=useState<SaleLine[]>([]),[pay,setPay]=useState('cash'),[customer,setCustomer]=useState('');
  const [showProduct,setShowProduct]=useState(false),[showStock,setShowStock]=useState(false),[showExpense,setShowExpense]=useState(false);
+ const [editingProduct,setEditingProduct]=useState<Product|null>(null);
+const [editForm,setEditForm]=useState({name:'',category:'Beverages',unit:'piece',sale_price:'',low_stock_level:'5'});
  const [productForm,setProductForm]=useState({name:'',category:'Beverages',unit:'piece',sale_price:'',stock_qty:'0',low_stock_level:'5',track_stock:true});
  const [stockForm,setStockForm]=useState({product_id:'',movement_type:'stock_in',quantity:'',unit_cost:'',supplier:'',notes:''});
  const [expenseForm,setExpenseForm]=useState({category:'Utilities',description:'',amount:'',payment_method:'cash',expense_date:today(),vendor:''});
